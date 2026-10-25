@@ -7,7 +7,7 @@ int main() {
 	float sum = 0;
 	cin >> n;
 	while (i <= n) {
-		sum = sum + static_cast<float>(1) / i;
+		sum = sum + 1.0 / i;
 		i += 2;
 	}
 	cout << sum << endl;*/
